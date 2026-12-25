@@ -1,8 +1,8 @@
 class MdFixup < Formula
   desc "Markdown linter that normalizes formatting and wraps text"
   homepage "https://github.com/sylumer/md-fixup"
-  url "https://github.com/sylumer/md-fixup/releases/download/v0.1.36-sylumer.1/md-fixup-aarch64-apple-darwin.tar.gz"
-  sha256 "126ced26efaa0dce82319c457685dea3659beaeca785832603f2b96e5981824d"
+  url "https://github.com/sylumer/md-fixup/releases/download/v0.1.43-sylumer.1/md-fixup-aarch64-apple-darwin.tar.gz"
+  sha256 "8a3dd9486abacf504a260a40c24b0faf3f95b0bed3e90c04632f6b58760a4e88"
   license "MIT"
 
   def install
@@ -10,8 +10,8 @@ class MdFixup < Formula
   end
 
   test do
-    (testpath/"test.md").write("* Apple\n+ Banana\n")
+    (testpath/"test.md").write("* Apple\n+ Banana with snake_case_name and _this_\n")
     output = shell_output("#{bin}/md-fixup test.md")
-    assert_match "-", output
+    assert_match "* Banana with snake_case_name and *this*", output
   end
 end
