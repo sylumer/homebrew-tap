@@ -1,6 +1,6 @@
 cask "merrow" do
   version "1.1.0"
-  sha256 "a5a75202466ae06b3be87f30c723d33dbc249a6638a167f423f39e5dec78c4a8"
+  sha256 "284b97a340b4fa6dd9120d81b2237329aaaa6fe991bffdf3973fbfb691e86610"
 
   url "https://github.com/sylumer/merrow-support/releases/download/v#{version}/Merrow.dmg"
   name "Merrow"
