@@ -34,4 +34,5 @@ The following formulae are currently available via this tap/repo.
 # Casks
 The following casks are currently available via this tap/repo.
 
+- `merrow` - editor for Mermaid diagrams.
 - `sentinel` - menu-bar app for running and monitoring long-lived scripts.
