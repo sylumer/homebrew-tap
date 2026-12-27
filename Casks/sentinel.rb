@@ -1,6 +1,6 @@
 cask "sentinel" do
-  version "1.0"
-  sha256 "99ca43fd5fac45dec1071d921240cc5e82edbbe73541e1d04509c0e0d2fad4d7"
+  version "1.1.0"
+  sha256 "312421bacb02b5a810e170b070305a11d6b2b6f6c6355c5ce7c1d6caa42d251c"
 
   url "https://sentinel.thoughtasylum.com/downloads/v#{version}/Sentinel.dmg"
   name "Sentinel"
