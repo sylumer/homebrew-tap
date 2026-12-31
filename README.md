@@ -35,4 +35,5 @@ The following formulae are currently available via this tap/repo.
 The following casks are currently available via this tap/repo.
 
 - `merrow` - editor for Mermaid diagrams.
+- `refdeck` - menu-bar app that shows Markdown reference cards.
 - `sentinel` - menu-bar app for running and monitoring long-lived scripts.
